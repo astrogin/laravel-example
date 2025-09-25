@@ -1,0 +1,24 @@
+@import 'variables';
+@import "colors";
+@import "typography";
+@import '~bootstrap/scss/bootstrap';
+@import "components/index";
+@import "views/index";
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: $body-bg url(/../images/SQ_Mono_Tealbgd.png) repeat;
+}
+
+.pagination {
+  display: inline-flex;
+}

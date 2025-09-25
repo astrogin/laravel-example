@@ -1,0 +1,65 @@
+.footer {
+  background: url(/../images/footer-bg.jpg) repeat-y 50% 0;
+  color: $violet;
+  padding: 14px 0 16px;
+  border-top: 5px solid $body-bg;
+  min-height: 175px;
+  text-align: left;
+  .footer-container {
+    position: relative;
+    z-index: 1;
+    width: 919px;
+    margin: 0 auto;
+    -webkit-border-radius: 22px;
+    border-radius: 22px;
+    padding: 10px 19px 4px;
+    background: url(/../images/footer-bg2.jpg) repeat-y;
+    .footer-inside-container {
+      position: relative;
+      z-index: 2;
+      overflow: hidden;
+      border-bottom: 1px solid $light-violet;
+      padding: 0 0 12px;
+      ul {
+        margin: 0;
+        li {
+          display: block;
+          margin: 0;
+          a {
+            color: $light-violet;
+          }
+        }
+      }
+      > div {
+        float: left;
+      }
+      .footer-description {
+        width: 331px;
+        padding: 0 10px 0 0;
+        font: 12px/15px 'Brawler', Arial, Helvetica, sans-serif;
+      }
+      .footer-menu {
+        h1 {
+          margin: 0 0 2px;
+          font: 700 18px/17px 'Open Sans', Arial, Helvetica, sans-serif;
+        }
+        width: 216px;
+        padding: 0 0 0 16px;
+        border: solid $light-violet;
+        border-width: 0 1px;
+        margin: 16px 0 0;
+        outline: none;
+        font: 15px/20px Arial, Helvetica, sans-serif;
+      }
+      .sign-block {
+        width: 316px;
+        padding: 0 0 0 16px;
+        margin: 16px 0 0;
+      }
+    }
+  }
+  .panel {
+    padding: 7px 11px 0;
+    overflow: hidden;
+  }
+}

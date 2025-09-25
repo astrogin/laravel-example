@@ -1,0 +1,22 @@
+export const SET_USER = 'SET_USER';
+
+export const SET_CSRF = 'SET_CSRF';
+
+export const SET_VALIDATION_ERRORS = 'SET_VALIDATION_ERRORS';
+export const CLEAN_ERROR = 'CLEAN_ERROR';
+
+export const SET_OLD_INPUT = 'SET_OLD_INPUT';
+
+export const SET_TEMPLATE_DATA = 'SET_TEMPLATE_DATA';
+
+export const SET_STUDIO_DATA = 'SET_STUDIO_DATA';
+
+export const SET_ADDRESS_DATA = 'SET_ADDRESS_DATA';
+
+export const SET_COSTS = 'SET_COSTS';
+
+export const SET_EVENT_DATA = 'SET_EVENT_DATA';
+
+export const SET_STUDENT_DATA = 'SET_STUDENT_DATA';
+
+export const SET_PERFORMANCE_DATA = 'SET_PERFORMANCE_DATA';
